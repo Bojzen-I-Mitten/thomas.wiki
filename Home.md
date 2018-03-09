@@ -1,8 +1,8 @@
 Thomas TODO:
-fix size of translation gizmo
-Debug Ray
-Debug Sphere
-asset browser/file explorer (simple version pls)
+* fix size of translation gizmo
+* Debug Ray
+* Debug Sphere
+* asset browser/file explorer (simple version pls)
 add components via gui (half working)
  add childs (context menu)
 save scene/project
