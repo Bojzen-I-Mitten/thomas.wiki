@@ -9,7 +9,7 @@ Thomas TODO:
 * export to game! :D
 
 GUI TODO:
-* add hotkeys to some options like "Create empty object" and be able to press delete to delete objects and components
+* add hotkeys to some options like "Create empty object" and be able to press delete to delete objects and components. Support for adding hot keys are now implemented.
 * add components via gui (half working)
 * add childs (context menu)
 * save scene/project
