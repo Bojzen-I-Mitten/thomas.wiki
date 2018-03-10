@@ -8,7 +8,7 @@ Thomas TODO:
 * fix sound
 * export to game! :D
 
-GUI:
+GUI TODO:
 * add components via gui (half working)
 * add childs (context menu)
 * save scene/project
