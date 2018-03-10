@@ -7,6 +7,7 @@ Thomas TODO:
 * wrap all components [RIP]
 * fix sound
 * export to game! :D
+
 GUI:
 * add components via gui (half working)
 * add childs (context menu)
