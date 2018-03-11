@@ -1,6 +1,6 @@
 * Input class wrapped
 * Improved gizmos
-* Added removal of components from gameobject(buggy)
+* Added removal of components from gameobject
 * SoundComponent wrapped
 * Sound fixed
 * Fixed "Add component" list
