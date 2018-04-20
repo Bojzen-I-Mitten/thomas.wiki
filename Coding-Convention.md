@@ -45,7 +45,9 @@
 namespace thomas
 {
 	namespace resource { class Something; }
-	
+	/* The Example class is used to show an example of the coding convention of thomasCore (native c++).
+           It is very nice yes.
+        */
 	class Example : public resource::Something
 	{
 		public:
