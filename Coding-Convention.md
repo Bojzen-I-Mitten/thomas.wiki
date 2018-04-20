@@ -16,6 +16,7 @@
 * `Override` should follow an inherited function
 * Add a comment description of a class at the top of the header file
 * Comment your code!
+* Stay away from warnings (use casts)!
 
 ## Include
 * Relative include paths should use `""` (includes that are part of the same project)
@@ -39,15 +40,19 @@
 
 ## Example
 ```C++
+
+/* 
+   The Example class is used to show an example of the coding convention of thomasCore (native c++).
+   It is very nice yes.
+*/
+
 #include "..\resource.h"
 #include <memory>
 
 namespace thomas
 {
 	namespace resource { class Something; }
-	/* The Example class is used to show an example of the coding convention of thomasCore (native c++).
-           It is very nice yes.
-        */
+	
 	class Example : public resource::Something
 	{
 		public:
@@ -62,7 +67,8 @@ namespace thomas
 			
 		public:
 			void SetVar3(const int & v3);
-			void SetVarB(const float &value);
+			void SetVarB(const float & value);
+
 		public:
 			int GetVariable3() const;	
 			float GetVarB() const;
