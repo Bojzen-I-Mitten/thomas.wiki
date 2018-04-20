@@ -7,5 +7,5 @@
 
 # Memory
 * Raw pointers is unsafe and not allowed
-* Use smart pointers when managing dynamic memory
+* Use smart pointers when managing dynamic memory (ComPtr when dealing with DX11 code)
 
