@@ -38,7 +38,7 @@
 * Add lambda expressions inside your functions when appropriate
 
 ## Example
-```
+```C++
 #include "..\resource.h"
 #include <memory>
 
