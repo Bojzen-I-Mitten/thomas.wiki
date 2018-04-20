@@ -2,10 +2,46 @@
 * Constructors and destructors should be separated by a separate public/private keyword
 * Setters and getters should be separated by a separate public/private keyword
 * Functions should begin with a captial letter
+* Public functions should be listed before private
+* Public variables should be listed before private
+* Encapsulate the class in the appropiate namespace
+* Add class instances (if possible) in the header file
 * Add a m_ prefix before non-static class variables
 * Add a s_ prefix before static variables 
+* Separate static functions from non-static 
+* Separate static variables from non-static
+* Only include header files which are necessary
+* `Override` should follow an inherited function
+* Add a comment description of a class at the top of the header file
+* Comment your code!
+
+# Include
+* Relative include paths should use `""`
+* Absolute include paths should use `<>`
+* Use backslashes (`\`) instead of forward slashes (`/`) in filepaths
+
+# Setters & Getters
+
+* Setters functions should have `const &` before a parameter type variable.
+* Getter functions should have a `const` qualifier after the function (except static getter functions)
 
 # Memory
 * Raw pointers is unsafe and not allowed
 * Use smart pointers when managing dynamic memory (ComPtr when dealing with DX11 code)
+
+# Tips & Tricks
+* Add default values for parameters in constructors
+* Add the `default` keyword to either an empty constructor or destructor
+* Consider using the `auto` keyword when dealing with long expressions
+* Add lambda expressions inside your functions when appropriate
+
+
+
+
+
+
+
+
+
+
 
