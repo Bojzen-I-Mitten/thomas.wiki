@@ -7,7 +7,6 @@
 * Public functions should be listed before private
 * Public variables should be listed before private
 * Encapsulate the class in the appropriate namespace
-* Add class instances (if possible) in the header file
 * Add a m_ prefix before non-static class variables
 * Add a s_ prefix before static variables 
 * Separate static functions from non-static 
