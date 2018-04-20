@@ -36,3 +36,50 @@
 * Add the `default` keyword to either an empty constructor or destructor
 * Consider using the `auto` keyword when dealing with long expressions
 * Add lambda expressions inside your functions when appropriate
+
+## Example
+```
+#include "..\resource.h"
+#include <memory>
+
+namespace thomas
+{
+	namespace resource { class Something; }
+	
+	class Example : public resource::Something
+	{
+		public:
+			Example();
+			~Example() = default;
+			void Update();
+			void Render();
+			
+		public:
+			void InheritedFunction() {} override;
+			bool SomethingElse();
+			
+		public:
+			void SetVar3(const int & v3);
+			void SetVarB(const float &value);
+		public:
+			int GetVariable3() const;	
+			float GetVarB() const;
+			
+		private:
+			static void Function1();
+			static bool Function2();
+			
+		private:
+			void Function3();
+			bool Function4();
+			
+		public:
+			static unsigned int s_variable1;
+			static bool s_variable2;
+			
+		private:
+			int m_variable3;
+			std::unique_ptr<Resource> m_resource;
+	};
+}
+```
