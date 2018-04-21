@@ -56,9 +56,9 @@ namespace thomas
 	class Example : public resource::Something
 	{
 		public:
-			Example(const int & v);
+			Example(const int & v, const float & p = 0.f);
 			~Example() = default;
-			void Update();
+			void Update(double dt);
 			void Render();
 			
 		public:
