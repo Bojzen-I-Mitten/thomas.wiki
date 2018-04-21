@@ -32,6 +32,7 @@
 * Use smart pointers when managing dynamic memory (ComPtr when dealing with DX11 code)
 
 ## Tips & Tricks
+* Pre-increment is faster than post increment
 * Add default values for parameters in constructors
 * Add the `default` keyword to either an empty constructor or destructor
 * Consider using the `auto` keyword when dealing with long expressions
