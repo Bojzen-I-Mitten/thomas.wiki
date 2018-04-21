@@ -24,7 +24,7 @@
 
 ## Setters & Getters
 
-* Setters functions should have `const &` before a parameter type variable.
+* Setters functions should have `const &` before a parameter type variable
 * Getter functions should have a `const` qualifier after the function (except static getter functions)
 
 ## Memory
@@ -45,6 +45,7 @@
    It is very nice yes.
 */
 
+#pragma once
 #include "..\resource.h"
 #include <memory>
 
@@ -55,14 +56,14 @@ namespace thomas
 	class Example : public resource::Something
 	{
 		public:
-			Example();
+			Example(const int & v);
 			~Example() = default;
 			void Update();
 			void Render();
 			
 		public:
 			void InheritedFunction() {} override;
-			bool SomethingElse();
+			bool SomethingElse(const std::string & n);
 			
 		public:
 			void SetVar3(const int & v3);
