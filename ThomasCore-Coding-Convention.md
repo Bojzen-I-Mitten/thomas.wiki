@@ -29,7 +29,7 @@
 
 ## Memory
 * Raw pointers are unsafe and not allowed
-* Use smart pointers when managing dynamic memory (ComPtr when dealing with DX11 code)
+* Use smart pointers when managing dynamic memory
 
 ## Tips & Tricks
 * Pre-increment is faster than post increment
