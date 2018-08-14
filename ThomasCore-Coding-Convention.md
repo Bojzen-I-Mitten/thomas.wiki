@@ -32,7 +32,7 @@
 * Use smart pointers when managing dynamic memory
 
 ## Tips & Tricks
-* Pre-increment is faster than post increment
+* Pre-increment is faster than post increment (mostly, depends on the compiler :))
 * Add default values for parameters in constructors
 * Add the `default` keyword to either an empty constructor or destructor
 * Consider using the `auto` keyword when dealing with long expressions
