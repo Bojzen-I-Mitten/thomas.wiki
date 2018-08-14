@@ -1,7 +1,7 @@
 # C++ coding convention
 ## General
 * Functions and variables should be separated with public/private keywords
-* Constructors and destructors should be separated from other class members with a public/private keyword
+* Constructors and destructors should be separated from other class members with a public/private keyword (if the class gets too messy) 
 * Setters and getters should be separated from other class members with a public/private keyword
 * Functions should begin with a capital letter
 * Public functions should be listed before private
