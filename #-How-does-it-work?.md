@@ -1,9 +1,9 @@
 # How does it work?
 Thomas is made out of 3 projects, each running its own programming language.
 
-##ThomasCore
+## ThomasCore
 ThomasCore is the Core of the game engine. It uses C++ and is refered to as "native code". It contains the meat of the engine such as rendering and physics.
-###Structure
+### Structure
 * Editor:
 Contains classes associated with the editor that uses special rendering, Gizmos and grid etc... 
 * Graphics:
@@ -15,10 +15,10 @@ Contains resources that are loaded from the computer. Models, audio, texture, sh
 * Utils:
 Utility classes that provides helpfull function to directX and stuff
 
-##ThomasEngine
+## ThomasEngine
 Here lies the main update and rendering loop of the engine (thomasManaged). It also contains all the code that is needed to "glue" classes to C#. It is written in C++/CLI, it looks like C++ in many ways but differs a bit.
 
-###Structure.
+### Structure.
 The structure is very similar to ThomasCore as it contains a lot of glue code.
 * Attributes:
 Contains custom attributes that is used for scripts.
@@ -30,10 +30,10 @@ It is in these files most of the real component system exists and its from here 
 *Resource:
 Contains the c++/CLI part of the resource system. Most of the resource managing part of the code exists here.
 
-##ThomasEditor
+## ThomasEditor
 Here all the editor code exists. It is written in C# and uses WPF for the graphical interface.
 It communicated with thomasEngine that communicates with ThomasCore.
-###Structure
+### Structure
 * Elements:
 Contains different elements of the GUI that is separated from one another.
 * Inspectors:
@@ -42,7 +42,7 @@ Contains the custom inspectors that exists to view objects from the engine.
 Pure C# classes to help with stuff like creating visual studio solutions blabla.
 
 
-##Example
+## Example
 The following is an example of a native component(ThomasCore) that has been made avaiable to use in scripts and the engine.
 
 C++ part:
