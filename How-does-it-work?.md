@@ -25,10 +25,10 @@ Contains custom attributes that is used for scripts.
 * Math:
 Contains glue code for specific math types like vector, quaternion etc...
 * Object:
-Contains the c++/CLI part of the entity component system and all the glued components from ThomasCore.
+Contains the C++/CLI part of the entity component system and all the glued components from ThomasCore.
 It is in these files most of the real component system exists and its from here the C# scripts will get other components.
 * Resource:
-Contains the c++/CLI part of the resource system. Most of the resource managing part of the code exists here.
+Contains the C++/CLI part of the resource system. Most of the resource managing part of the code exists here.
 
 ## ThomasEditor
 Here all the editor code exists. It is written in C# and uses WPF for the graphical interface.
