@@ -1,6 +1,6 @@
 # C++ coding convention
 ## General
-* Use const qualifiers whenever possible
+* Use const qualifiers whenever possible for variables and functions
 * Functions and variables should be separated with public/private keywords
 * Constructors and destructors should be separated from other class members with a public/private keyword (if the class gets too messy) 
 * Setters and getters should be separated from other class members with a public/private keyword
