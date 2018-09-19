@@ -21,7 +21,7 @@
 ## Include
 * Relative include paths should use `""` (includes that are part of the same project)
 * Absolute include paths should use `<>` (includes from other projects or 3pps)
-* Use backslashes (`\`) instead of forward slashes (`/`) in filepaths
+* Use forward slashes (`/`) in filepaths
 
 ## Setters & Getters
 
