@@ -23,6 +23,56 @@
 * Absolute include paths should use `<>` (includes from other projects or 3pps)
 * Use forward slashes (`/`) in filepaths
 
+## Comments
+
+* Add descriptive comments to your code 
+* Avoid commenting when the intention of the code is clear
+* Add an extra space to your comment
+
+```C++
+//This is a comment // Not allowed
+// This is a comment // Ok!
+```
+## Spacing
+
+* Spacing shall always be added between operators, assignments, conditions etc, to make the code more readable
+
+```C++
+for(int i=0;i<3;++i) // Not allowed
+{
+...
+}
+
+for(int i = 0; i < 3; ++i) // Ok!
+{
+...
+}
+
+// Not alllowed
+int a=4;
+std::string s="";
+
+// Ok!
+int a = 4;
+std::string s = "";
+```
+
+## Braces & Brackets
+
+* Egyptian style for braces and brackets is not allowed
+* Braces and brackets shall be placed on a new line
+
+```C++
+for(;;){ // Not allowed (egyptian style)
+...
+}
+
+for(;;) // Ok!
+{
+...
+}
+```
+
 ## Setters & Getters
 
 * Setters functions should have `const &` before a parameter type variable
@@ -31,9 +81,9 @@
 ## Memory
 * Raw pointers are unsafe and not allowed
 * Use smart pointers when managing dynamic memory
-
+* Consider the possibility of using an object first rather than a pointer to an object
 ## Tips & Tricks
-* Pre-increment is faster than post increment (mostly, depends on the compiler :))
+* Pre-increment is faster than post increment
 * Add default values for parameters in constructors
 * Add the `default` keyword to either an empty constructor or destructor
 * Consider using the `auto` keyword when dealing with long expressions
@@ -48,7 +98,7 @@
 */
 
 #pragma once
-#include "..\resource.h"
+#include "../resource.h"
 #include <memory>
 
 namespace thomas
